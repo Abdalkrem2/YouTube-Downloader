@@ -15,5 +15,5 @@ Click the **Fork** button at the top right of this GitHub page.
 ### 2. Clone Your Fork
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YouTube-Downloader.git
+git clone https://github.com/YOUR_USERNAME/youtube-hq-downloader.git
 cd youtube-hq-downloader
